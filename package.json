@@ -1,0 +1,14 @@
+{
+  "name": "pluck-x402-ecommerce-agent-starter",
+  "version": "1.0.0",
+  "description": "Starter agent for ecommerce/TikTok Shop using Pluck free preview and x402 endpoints",
+  "type": "module",
+  "main": "pluck-ecommerce-agent.mjs",
+  "scripts": {
+    "start": "node pluck-ecommerce-agent.mjs https://plucklive.com/for/skincare --hook \"Stop buying bitter matcha until you read this\""
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

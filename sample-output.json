@@ -1,0 +1,32 @@
+﻿{
+  "url": "https://plucklive.com/for/skincare",
+  "markdown": {
+    "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+    "headings": 3,
+    "chars": 878
+  },
+  "product": {
+    "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+    "brand": "Plucklive",
+    "priceUsd": 0,
+    "currency": "USD"
+  },
+  "seo": {
+    "score": 86,
+    "grade": "B",
+    "titleLength": 61,
+    "issues": null
+  },
+  "hook": {
+    "score": 1.78,
+    "verdict": "strong",
+    "probabilities": {
+      "0": 0.06841061836467971,
+      "1": 0.27332610600985296,
+      "2": 0.4642459455375707,
+      "3": 0.19401733008789665
+    },
+    "engine": "gemini-decision-1",
+    "latencyMs": 174
+  }
+}
